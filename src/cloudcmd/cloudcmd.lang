@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the cloudcmd TOS 7 Docker application.
+# File name MUST be: cloudcmd.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander 是运行在您的 TerraMaster NAS 上的 Web 文件管理器，内置编辑器和控制台，全部在单个容器内。基于官方 coderaiser/cloudcmd Docker Hub 容器镜像打包（MIT）。它只管理自己应用数据文件夹中的文件，而不是整个 NAS。使用 admin 登录，密码在首次启动时生成并保存为应用数据文件夹中的 .password 文件；编辑该文件并重启即可更改密码。未打包任何凭据。认证已开启：没有密码就打不开文件管理器。它使用明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 228 MB。"
+
+[zh-hk]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander 是運行在您的 TerraMaster NAS 上的 Web 檔案管理員，內置編輯器和控制台，全部在單個容器內。基於官方 coderaiser/cloudcmd Docker Hub 容器映像打包（MIT）。它只管理自己應用程式資料夾中的檔案，而不是整個 NAS。使用 admin 登入，密碼在首次啟動時生成並保存為應用程式資料夾中的 .password 檔案；編輯該檔案並重新啟動即可更改密碼。未打包任何憑據。認證已開啟：沒有密碼就打不開檔案管理員。它使用明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 228 MB。"
+
+[en-us]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander is a web file manager with a built-in editor and console for your TerraMaster NAS, in a single container. Packaged from the official coderaiser/cloudcmd Docker Hub image (MIT). It manages only the files in its own app data folder, not the whole NAS. Sign in as admin with the password generated on first start and saved as .password in the app data folder; edit that file and restart to change it. No credential is packaged. Authentication is on: without the password the file manager does not open. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 228 MB."
+
+[ko-kr]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander는 TerraMaster NAS에서 단일 컨테이너로 실행되는 웹 파일 관리자이며, 편집기와 콘솔이 내장되어 있습니다. 공식 coderaiser/cloudcmd Docker Hub 컨테이너 이미지(MIT)로 패키징되었습니다. NAS 전체가 아니라 자체 앱 데이터 폴더 안의 파일만 관리합니다. admin으로 로그인하며, 비밀번호는 첫 시작 시 생성되어 앱 데이터 폴더의 .password 파일에 저장됩니다. 해당 파일을 편집하고 다시 시작하면 비밀번호를 변경할 수 있습니다. 패키징된 자격 증명은 없습니다. 인증이 켜져 있어 비밀번호 없이는 파일 관리자가 열리지 않습니다. 평문 HTTP로 제공되므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 228MB입니다."
+
+[ja-jp]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander は TerraMaster NAS 上の単一コンテナで動く Web ファイルマネージャで、エディタとコンソールを内蔵しています。公式 coderaiser/cloudcmd Docker Hub コンテナイメージ（MIT）でパッケージングされています。NAS 全体ではなく、自身のアプリデータフォルダ内のファイルだけを管理します。admin でログインし、パスワードは初回起動時に生成されアプリデータフォルダの .password に保存されます。そのファイルを編集して再起動すると変更できます。認証情報は同梱されていません。認証は有効で、パスワードなしではファイルマネージャは開きません。平文 HTTP のため、信頼できる LAN のみで使用し、インターネットに公開しないでください。初回ダウンロードは約 228 MB です。"
+
+[de-de]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander ist ein Web-Dateimanager mit eingebautem Editor und Konsole für Ihr TerraMaster NAS, in einem einzigen Container. Gepackt aus dem offiziellen coderaiser/cloudcmd Container-Image von Docker Hub (MIT). Er verwaltet nur die Dateien in seinem eigenen App-Datenordner, nicht das gesamte NAS. Melden Sie sich als admin mit dem beim ersten Start generierten Passwort an, das als .password im App-Datenordner gespeichert wird; bearbeiten Sie diese Datei und starten Sie neu, um es zu ändern. Es sind keine Zugangsdaten enthalten. Die Authentifizierung ist aktiviert: Ohne das Passwort öffnet sich der Dateimanager nicht. Es nutzt unverschlüsseltes HTTP, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download etwa 228 MB."
+
+[fr-fr]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander est un gestionnaire de fichiers web avec éditeur et console intégrés pour votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle coderaiser/cloudcmd sur Docker Hub (MIT). Il ne gère que les fichiers de son propre dossier de données d'application, pas tout le NAS. Connectez-vous en tant qu'admin avec le mot de passe généré au premier démarrage et enregistré sous le nom .password dans le dossier de données ; modifiez ce fichier et redémarrez pour le changer. Aucun identifiant n'est inclus. L'authentification est activée : sans le mot de passe, le gestionnaire de fichiers ne s'ouvre pas. Il sert du HTTP en clair, utilisez-le donc uniquement sur un LAN de confiance et ne l'exposez jamais à Internet. Premier téléchargement environ 228 Mo."
+
+[it-it]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander è un file manager web con editor e console integrati per il tuo NAS TerraMaster, in un unico contenitore. Pacchettizzato dall'immagine contenitore ufficiale coderaiser/cloudcmd su Docker Hub (MIT). Gestisce solo i file nella propria cartella dati dell'app, non l'intero NAS. Accedi come admin con la password generata al primo avvio e salvata come .password nella cartella dati dell'app; modifica quel file e riavvia per cambiarla. Nessuna credenziale è inclusa. L'autenticazione è attiva: senza la password il file manager non si apre. Serve HTTP in chiaro, quindi usalo solo su una LAN affidabile e non esporlo mai a Internet. Primo download circa 228 MB."
+
+[es-es]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander es un administrador de archivos web con editor y consola integrados para su NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial coderaiser/cloudcmd en Docker Hub (MIT). Solo gestiona los archivos de su propia carpeta de datos de la aplicación, no todo el NAS. Inicie sesión como admin con la contraseña generada en el primer inicio y guardada como .password en la carpeta de datos; edite ese archivo y reinicie para cambiarla. No se incluye ninguna credencial. La autenticación está activada: sin la contraseña, el administrador de archivos no se abre. Sirve HTTP sin cifrar, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Primera descarga de unos 228 MB."
+
+[hu-hu]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "A Cloud Commander egy webes fájlkezelő beépített szerkesztővel és konzollal a TerraMaster NAS-ához, egyetlen konténerben. A hivatalos coderaiser/cloudcmd Docker Hub konténerképből csomagolva (MIT). Csak a saját alkalmazás-adatmappájában lévő fájlokat kezeli, nem az egész NAS-t. Jelentkezzen be adminként az első indításkor generált, az alkalmazás adatmappájában .password néven mentett jelszóval; a fájl szerkesztésével és újraindítással módosíthatja. Nincs csomagolt hitelesítő adat. A hitelesítés be van kapcsolva: jelszó nélkül a fájlkezelő nem nyílik meg. Titkosítatlan HTTP-t szolgál ki, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés körülbelül 228 MB."
+
+[pl-pl]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander to internetowy menedżer plików z wbudowanym edytorem i konsolą dla Twojego NAS TerraMaster, w jednym kontenerze. Spakowany z oficjalnego obrazu kontenera coderaiser/cloudcmd z Docker Hub (MIT). Zarządza wyłącznie plikami we własnym folderze danych aplikacji, a nie całym NAS. Zaloguj się jako admin przy użyciu hasła wygenerowanego przy pierwszym uruchomieniu i zapisanego jako .password w folderze danych aplikacji; edytuj ten plik i uruchom ponownie, aby je zmienić. Nie dołączono żadnych danych logowania. Uwierzytelnianie jest włączone: bez hasła menedżer plików się nie otworzy. Udostępnia nieszyfrowany HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj go do internetu. Pierwsze pobranie około 228 MB."
+
+[tr-tr]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander, TerraMaster NAS'ınız için yerleşik düzenleyici ve konsola sahip bir web dosya yöneticisidir ve tek bir kapsayıcıda çalışır. Resmi coderaiser/cloudcmd Docker Hub kapsayıcı görüntüsünden paketlenmiştir (MIT). NAS'ın tamamını değil, yalnızca kendi uygulama veri klasöründeki dosyaları yönetir. admin olarak, ilk başlatmada oluşturulup uygulama veri klasöründe .password olarak kaydedilen parolayla oturum açın; değiştirmek için bu dosyayı düzenleyip yeniden başlatın. Paketlenmiş kimlik bilgisi yoktur. Kimlik doğrulama açıktır: parola olmadan dosya yöneticisi açılmaz. Düz HTTP sunar, bu nedenle yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 228 MB'dır."
+
+[ru-ru]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander — это веб-файловый менеджер со встроенным редактором и консолью для вашего NAS TerraMaster, в одном контейнере. Собран из официального образа контейнера coderaiser/cloudcmd на Docker Hub (MIT). Он управляет только файлами в собственной папке данных приложения, а не всем NAS. Войдите как admin с паролем, сгенерированным при первом запуске и сохранённым как .password в папке данных приложения; отредактируйте этот файл и перезапустите, чтобы изменить пароль. Учётные данные не включены. Аутентификация включена: без пароля файловый менеджер не откроется. Работает по незашифрованному HTTP, поэтому используйте его только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 228 МБ."
+
+[pt-pt]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "O Cloud Commander é um gestor de ficheiros web com editor e consola integrados para o seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial coderaiser/cloudcmd no Docker Hub (MIT). Gere apenas os ficheiros da sua própria pasta de dados da aplicação, não todo o NAS. Inicie sessão como admin com a palavra-passe gerada no primeiro arranque e guardada como .password na pasta de dados da aplicação; edite esse ficheiro e reinicie para a alterar. Nenhuma credencial está incluída. A autenticação está ativada: sem a palavra-passe, o gestor de ficheiros não abre. Serve HTTP sem encriptação, por isso use-o apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 228 MB."
+
+[cs-cz]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander je webový správce souborů s vestavěným editorem a konzolí pro váš NAS TerraMaster v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru coderaiser/cloudcmd na Docker Hubu (MIT). Spravuje pouze soubory ve vlastní datové složce aplikace, nikoli celý NAS. Přihlaste se jako admin pomocí hesla vygenerovaného při prvním spuštění a uloženého jako .password v datové složce aplikace; úpravou tohoto souboru a restartem heslo změníte. Nejsou přibaleny žádné přihlašovací údaje. Ověřování je zapnuté: bez hesla se správce souborů neotevře. Poskytuje nešifrované HTTP, používejte jej proto pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení přibližně 228 MB."
+
+[da-dk]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander er en webfilhåndtering med indbygget editor og konsol til din TerraMaster NAS, i en enkelt container. Pakket fra det officielle coderaiser/cloudcmd containerimage på Docker Hub (MIT). Den håndterer kun filerne i sin egen appdatamappe, ikke hele NAS'en. Log ind som admin med den adgangskode, der genereres ved første start og gemmes som .password i appens datamappe; rediger filen og genstart for at ændre den. Ingen legitimationsoplysninger er medtaget. Godkendelse er slået til: uden adgangskoden åbner filhåndteringen ikke. Den leverer ukrypteret HTTP, så brug den kun på et betroet LAN og udstil den aldrig til internettet. Første download ca. 228 MB."
+
+[nl-nl]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander is een webbestandsbeheerder met een ingebouwde editor en console voor uw TerraMaster NAS, in één container. Verpakt vanuit de officiële coderaiser/cloudcmd containerimage op Docker Hub (MIT). Het beheert alleen de bestanden in de eigen app-gegevensmap, niet de hele NAS. Meld u aan als admin met het wachtwoord dat bij de eerste start wordt gegenereerd en opgeslagen als .password in de app-gegevensmap; bewerk dat bestand en start opnieuw om het te wijzigen. Er zijn geen inloggegevens meegeleverd. Authenticatie staat aan: zonder het wachtwoord opent de bestandsbeheerder niet. Het serveert onversleutelde HTTP, dus gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 228 MB."
+
+[nb-no]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander er en nettbasert filbehandler med innebygd redigeringsprogram og konsoll for din TerraMaster NAS, i én enkelt container. Pakket fra det offisielle coderaiser/cloudcmd-containerbildet på Docker Hub (MIT). Den håndterer bare filene i sin egen appdatamappe, ikke hele NAS-en. Logg inn som admin med passordet som genereres ved første oppstart og lagres som .password i appens datamappe; rediger filen og start på nytt for å endre det. Ingen legitimasjon er pakket med. Autentisering er på: uten passordet åpnes ikke filbehandleren. Den serverer ukryptert HTTP, så bruk den bare på et klarert LAN og aldri eksponer den mot internett. Første nedlasting ca. 228 MB."
+
+[sv-se]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander är en webbfilhanterare med inbyggd editor och konsol för din TerraMaster NAS, i en enda container. Paketerad från den officiella coderaiser/cloudcmd-containeravbildningen på Docker Hub (MIT). Den hanterar bara filerna i sin egen appdatamapp, inte hela NAS-enheten. Logga in som admin med lösenordet som genereras vid första starten och sparas som .password i appens datamapp; redigera filen och starta om för att ändra det. Inga inloggningsuppgifter medföljer. Autentisering är aktiverad: utan lösenordet öppnas inte filhanteraren. Den levererar okrypterad HTTP, så använd den bara på ett betrott LAN och exponera den aldrig mot internet. Första nedladdning cirka 228 MB."
+
+[el-gr]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Το Cloud Commander είναι ένας διαχειριστής αρχείων ιστού με ενσωματωμένο πρόγραμμα επεξεργασίας και κονσόλα για το TerraMaster NAS σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ coderaiser/cloudcmd στο Docker Hub (MIT). Διαχειρίζεται μόνο τα αρχεία στον δικό του φάκελο δεδομένων της εφαρμογής, όχι ολόκληρο το NAS. Συνδεθείτε ως admin με τον κωδικό πρόσβασης που δημιουργείται κατά την πρώτη εκκίνηση και αποθηκεύεται ως .password στον φάκελο δεδομένων της εφαρμογής· επεξεργαστείτε αυτό το αρχείο και επανεκκινήστε για να τον αλλάξετε. Δεν περιλαμβάνονται διαπιστευτήρια. Ο έλεγχος ταυτότητας είναι ενεργός: χωρίς τον κωδικό πρόσβασης ο διαχειριστής αρχείων δεν ανοίγει. Παρέχει μη κρυπτογραφημένο HTTP, επομένως χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 228 MB."
+
+[ro-ro]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander este un gestionar de fișiere web cu editor și consolă încorporate pentru NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container coderaiser/cloudcmd de pe Docker Hub (MIT). Gestionează numai fișierele din propriul dosar de date al aplicației, nu întregul NAS. Autentificați-vă ca admin cu parola generată la prima pornire și salvată ca .password în dosarul de date al aplicației; editați acel fișier și reporniți pentru a o schimba. Nu sunt incluse credențiale. Autentificarea este activată: fără parolă, gestionarul de fișiere nu se deschide. Servește HTTP necriptat, deci folosiți-l numai într-o rețea LAN de încredere și nu-l expuneți niciodată la internet. Prima descărcare, aproximativ 228 MB."
+
+[th-th]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander คือตัวจัดการไฟล์บนเว็บที่มีตัวแก้ไขและคอนโซลในตัวสำหรับ TerraMaster NAS ของคุณ ทำงานในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ทางการ coderaiser/cloudcmd บน Docker Hub (MIT) จัดการเฉพาะไฟล์ในโฟลเดอร์ข้อมูลของแอปเท่านั้น ไม่ใช่ทั้ง NAS เข้าสู่ระบบในฐานะ admin ด้วยรหัสผ่านที่สร้างขึ้นเมื่อเริ่มต้นครั้งแรกและบันทึกเป็น .password ในโฟลเดอร์ข้อมูลของแอป แก้ไขไฟล์นั้นแล้วรีสตาร์ทเพื่อเปลี่ยนรหัสผ่าน ไม่ได้บรรจุข้อมูลประจำตัวไว้ การยืนยันตัวตนเปิดอยู่ หากไม่มีรหัสผ่าน ตัวจัดการไฟล์จะไม่เปิด ให้บริการผ่าน HTTP ที่ไม่เข้ารหัส จึงควรใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และห้ามเปิดสู่ internet โดยเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 228 MB"
+
+[vi-vn]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander là trình quản lý tệp web với trình chỉnh sửa và bảng điều khiển tích hợp cho NAS TerraMaster của bạn, trong một container duy nhất. Được đóng gói từ image container chính thức coderaiser/cloudcmd trên Docker Hub (MIT). Nó chỉ quản lý các tệp trong thư mục dữ liệu của chính ứng dụng, không phải toàn bộ NAS. Đăng nhập với tên admin bằng mật khẩu được tạo ở lần khởi động đầu tiên và lưu dưới dạng .password trong thư mục dữ liệu của ứng dụng; chỉnh sửa tệp đó rồi khởi động lại để đổi mật khẩu. Không có thông tin đăng nhập nào được đóng gói. Xác thực đang bật: nếu không có mật khẩu, trình quản lý tệp sẽ không mở. Nó phục vụ HTTP không mã hóa, vì vậy chỉ dùng trên mạng LAN đáng tin cậy và không bao giờ để lộ ra internet. Lần tải xuống đầu tiên khoảng 228 MB."
+
+[id-id]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander adalah pengelola file web dengan editor dan konsol bawaan untuk NAS TerraMaster Anda, dalam satu container. Dikemas dari image container resmi coderaiser/cloudcmd di Docker Hub (MIT). Ia hanya mengelola file di folder data aplikasinya sendiri, bukan seluruh NAS. Masuk sebagai admin dengan kata sandi yang dibuat saat pertama kali dijalankan dan disimpan sebagai .password di folder data aplikasi; edit file tersebut lalu mulai ulang untuk mengubahnya. Tidak ada kredensial yang dikemas. Autentikasi aktif: tanpa kata sandi, pengelola file tidak akan terbuka. Ia melayani HTTP tanpa enkripsi, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 228 MB."
+
+[ar-sa]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander هو مدير ملفات ويب مزود بمحرر ووحدة تحكم مدمجين لجهاز TerraMaster NAS الخاص بك، في حاوية واحدة. تم تجميعه من صورة الحاوية الرسمية coderaiser/cloudcmd على Docker Hub (MIT). وهو يدير فقط الملفات الموجودة في مجلد بيانات التطبيق الخاص به، وليس جهاز NAS بالكامل. سجّل الدخول بصفتك admin باستخدام كلمة المرور التي يتم إنشاؤها عند التشغيل الأول وحفظها باسم .password في مجلد بيانات التطبيق؛ حرّر ذلك الملف وأعد التشغيل لتغييرها. لا توجد بيانات اعتماد مضمّنة. المصادقة مفعّلة: بدون كلمة المرور لن يفتح مدير الملفات. وهو يقدّم HTTP غير مشفّر، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 228 ميغابايت."
+
+[he-il]
+name = "Cloud Commander"
+auth = "__PUBLISHER__"
+descript = "Cloud Commander הוא מנהל קבצים מבוסס אינטרנט עם עורך ומסוף מובנים עבור ה-NAS TerraMaster שלך, במכולה אחת. נארז מתמונת המכולה הרשמית coderaiser/cloudcmd ב-Docker Hub (MIT). הוא מנהל רק את הקבצים שבתיקיית הנתונים של האפליקציה עצמה, לא את כל ה-NAS. היכנס כ-admin עם הסיסמה שנוצרת בהפעלה הראשונה ונשמרת כ-.password בתיקיית הנתונים של האפליקציה; ערוך את הקובץ והפעל מחדש כדי לשנות אותה. לא נארזו פרטי גישה. האימות מופעל: בלי הסיסמה מנהל הקבצים לא ייפתח. הוא מגיש HTTP לא מוצפן, לכן השתמש בו רק ב-LAN מהימן ואל תחשוף אותו לאינטרנט לעולם. ההורדה הראשונה כ-228 MB."

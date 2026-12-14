@@ -1,0 +1,78 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official coderaiser/cloudcmd image from Docker Hub,
+    # version-pinned to 19.25.3-slim for amd64 and arm64
+    # (verified from the registry index; 19.25.3 is the
+    # packaged upstream release, not latest).
+    image: coderaiser/cloudcmd:19.25.3-slim
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # Non-root (review V1): the image ships no USER and
+    # defaults to root, so the compose pins UID/GID 1000
+    # (the image's node user). The upstream terminal binary
+    # (gritty) lives under /root/.bun and /root is mode 700,
+    # so it is unreachable as UID 1000 and the terminal is
+    # switched off below; the file manager, editor and
+    # console keep working (verified live).
+    user: "1000:1000"
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web UI port only (8000 inside the container): the
+    # file manager, editor and console are served from
+    # this one port.
+    ports:
+      - "18710:8000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # The image's node user has HOME /home/node, which
+      # is root-owned mode 700 in this image, so cloudcmd
+      # cannot even read its config path there as UID 1000
+      # (EACCES aborts startup). Point HOME at the TOS
+      # data folder: the config file then lives at
+      # /data/.cloudcmd.json (absent, so upstream defaults
+      # apply) and any home writes stay in appdata.
+      - HOME=/data
+      # Basic authentication on (upstream default is off).
+      # The login name is admin and the password is
+      # generated per installation by the entrypoint below:
+      # the upstream default password is a published hash
+      # and must never be used.
+      - CLOUDCMD_AUTH=true
+      - CLOUDCMD_USERNAME=admin
+      # The file manager serves only the TOS data folder,
+      # never the whole container filesystem.
+      - CLOUDCMD_ROOT=/data
+      # The in-app terminal is off: its binary (gritty)
+      # lives under /root/.bun and /root is mode 700, so
+      # UID 1000 cannot execute it (verified in the
+      # image). The editor and console stay on.
+      - CLOUDCMD_TERMINAL=false
+      # Never open a browser on the NAS itself.
+      - CLOUDCMD_OPEN=false
+    # No credential is packaged. This entrypoint generates
+    # a random admin password on first start, saves it in
+    # the TOS data folder (mode 600) and exports it; on
+    # later starts it reuses that file, so editing
+    # .password and restarting changes the login password.
+    # It then execs the image's own entrypoint unchanged.
+    entrypoint: ["bash", "-c", "mkdir -p /data; if [ ! -s /data/.password ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /data/.password && chmod 600 /data/.password; fi; CLOUDCMD_PASSWORD=$(cat /data/.password) exec /usr/src/cloudcmd/bin/cloudcmd.js"]
+    # The image ships no HEALTHCHECK, so the compose
+    # probes the web UI with the image's own node fetch.
+    # With authentication on, an unauthenticated request
+    # answers 401, which still proves the server is up,
+    # so 200 and 401 both count as healthy (verified
+    # live: exit 0 against the running server, exit 1
+    # against a wrong port).
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:8000/').then(r=>process.exit(r.status===200||r.status===401?0:1)).catch(()=>process.exit(1))\""]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18710
+    protocol: http
